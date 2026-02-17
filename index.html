@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>NMmssg NEXT LEVEL</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div id="join-screen">
+  <div class="join-box">
+    <h1>NMmssg</h1>
+    <input id="username" placeholder="Ваше имя">
+    <button onclick="join()">Войти</button>
+  </div>
+</div>
+
+<div id="chat-screen" class="hidden">
+  <div class="sidebar">
+    <h2>Онлайн</h2>
+    <div id="users"></div>
+  </div>
+
+  <div class="chat">
+    <div id="messages"></div>
+
+    <div class="input-area">
+      <input id="message-input" placeholder="Сообщение">
+      <button onclick="sendMessage()">➤</button>
+    </div>
+  </div>
+</div>
+
+<script src="/socket.io/socket.io.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
